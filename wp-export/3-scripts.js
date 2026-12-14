@@ -343,7 +343,7 @@
     // ===== Descarga / Ver online del PDF del Modelo Educativo =====
     (function () {
       var PDF = 'https://www.unemi.edu.ec/wp-content/uploads/2026/07/MODELO-EDUCATIVO-2026-COMPLETO-JULIO3F.pdf';
-      var ONLINE = 'https://heyzine.com/flip-book/c800b9001a.html';
+      var ONLINE = 'https://heyzine.com/flip-book/3fe6f3ff22.html';
       var d = document.getElementById('meuDescargaPDF');
       var v = document.getElementById('meuVerOnline');
       if (d) d.addEventListener('click', function () {
