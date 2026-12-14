@@ -5638,6 +5638,32 @@
     }
   </style>
 
+<style id="meu-secciones-nuevas">
+/* ===== SECCIONES NUEVAS (modelo socioconstructivista, 14/12/2026) ===== */
+.meu-grid-n { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 24px; margin-top: 40px; }
+.meu-card-n { background: #fff; border: 1px solid var(--line-light); padding: 32px 28px; transition: all .3s; }
+.meu-card-n:hover { transform: translateY(-6px); border-color: var(--orange); box-shadow: 0 20px 40px rgba(0, 35, 52, .1); }
+.meu-section--dark .meu-card-n { background: rgba(255, 255, 255, .04); border-color: rgba(255, 255, 255, .14); }
+.meu-card-n-num { font-size: 34px; font-weight: 800; color: var(--orange); line-height: 1; margin-bottom: 16px; }
+.meu-card-n > i { width: 48px; height: 48px; display: grid; place-items: center; background: var(--navy); color: var(--gold); font-size: 19px; margin-bottom: 18px; }
+.meu-section--dark .meu-card-n > i { background: var(--orange); color: #fff; }
+.meu-card-n h4 { font-size: 17px; font-weight: 800; line-height: 1.3; margin: 0 0 10px; }
+.meu-card-n p { font-size: 14px; line-height: 1.7; margin: 0; }
+.meu-section--light .meu-card-n p { color: #444 !important; }
+.meu-card-n ul { list-style: none; margin: 18px 0 0; padding: 0; }
+.meu-card-n li { list-style: none; padding: 8px 0 8px 14px; border-left: 3px solid var(--orange); margin: 0 0 8px; font-size: 14px; }
+.meu-tile-n { text-align: center; padding: 28px 16px; }
+.meu-tile-n > i { margin: 0 auto 14px; }
+.meu-tile-n h4 { font-size: 15px; margin: 0; }
+.meu-subhead-n { margin-top: 64px; padding-top: 36px; border-top: 1px solid var(--line-light); }
+.meu-section--dark .meu-subhead-n { border-top-color: rgba(255, 255, 255, .14); }
+.meu-subhead-n h3 { font-size: 24px; font-weight: 800; margin: 0; }
+.meu-subhead-n p { max-width: 780px; margin: 12px 0 0; font-size: 15px; line-height: 1.7; }
+.meu-chips-n { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.meu-chips-n span { padding: 8px 16px; border: 1px solid var(--orange); color: var(--orange); font-size: 13px; font-weight: 700; }
+@media (max-width: 980px) { .meu-grid-n { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .meu-grid-n { grid-template-columns: 1fr; } }
+</style>
 </head>
 
 <body>
@@ -5720,32 +5746,73 @@
 
       <div class="meu-intro-grid">
         <div class="meu-intro-text">
-          <span class="meu-label" style="color: var(--orange)">Visión institucional</span>
-          <h3>Ecosistema global de formación <span class="orange">por competencias</span></h3>
-          <p class="meu-sub">Hacia una formación inclusiva, flexible, tecnológica y socialmente transformadora.</p>
+          <span class="meu-label" style="color: var(--orange)">Fundamentos del modelo</span>
+          <h3>Socioconstructivista <span class="orange">basado en competencias</span></h3>
+          <p class="meu-sub">Un aprendizaje activo, situado, colaborativo y significativo.</p>
           <p>
-            El Modelo Educativo UNEMI 2026 constituye el marco orientador que articula la filosofía institucional,
-            el currículo, la enseñanza, la evaluación, la innovación, la internacionalización y la mejora continua
-            de los procesos formativos.
+            El Modelo Educativo UNEMI 2026 es el marco rector que orienta la formación de Grado, Posgrado y Educación Continua. Expresa la filosofía institucional y articula el currículo, la enseñanza, la evaluación, la investigación formativa, la vinculación con la sociedad, la innovación tecnológica, la internacionalización y el aseguramiento de la calidad.
           </p>
           <p>
-            Su propósito central es fortalecer una educación superior pertinente, humanista, inclusiva y
-            socialmente comprometida.
+            Se fundamenta en el paradigma socioconstructivista: el estudiante construye y reconstruye sus conocimientos en interacción con su realidad académica, profesional, social, cultural y tecnológica, con el docente como mediador pedagógico.
           </p>
         </div>
       </div>
 
       <div class="meu-quote">
-        <p>La universidad concibe la formación como un proceso orientado al desarrollo integral de la persona, en el que
-          la comunidad de aprendizaje se constituye en un espacio de construcción compartida de sentido, colaboración,
-          diálogo y formación para la vida.</p>
+        <p>Aprender, enseñar y evaluar constituyen dimensiones interdependientes e inseparables de una misma experiencia formativa.</p>
         <cite>— Modelo Educativo UNEMI 2026</cite>
       </div>
 
     </div>
   </section>
 
-  <!-- 8 DIMENSIONES — CAROUSEL 3D CON FLIP CARDS -->
+    <!-- PRINCIPIOS FILOSÓFICOS (nuevo) -->
+  <section class="meu-section meu-section--dark" id="me-fundamentos">
+    <div class="meu-container">
+      <div class="meu-section-head center">
+        <span class="meu-label">Filosofía institucional</span>
+        <h2 class="meu-h2">Principios <span class="orange">filosóficos rectores</span></h2>
+        <p class="meu-lead" style="margin: 20px auto 0">La UNEMI asume la educación superior como un derecho humano, un bien público y el fundamento del aprendizaje permanente, desde una concepción socioconstructivista del conocimiento.</p>
+      </div>
+      <div class="meu-grid-n" style="--cols:4">
+        <article class="meu-card-n"><div class="meu-card-n-num">01</div><h4>Humanismo integral</h4><p>Formación armónica de la persona en lo cognitivo, procedimental, actitudinal y relacional, para formar profesionales éticos y ciudadanos comprometidos.</p></article>
+        <article class="meu-card-n"><div class="meu-card-n-num">02</div><h4>Equidad e inclusión social</h4><p>Acceso, permanencia y culminación de los estudios sin discriminación, con la diversidad como valor de la comunidad académica.</p></article>
+        <article class="meu-card-n"><div class="meu-card-n-num">03</div><h4>Pertinencia y desarrollo sostenible</h4><p>Conocimiento, investigación y vinculación orientados a problemas reales del contexto local, nacional y global, alineados con los ODS.</p></article>
+        <article class="meu-card-n"><div class="meu-card-n-num">04</div><h4>Innovación con fundamento ético</h4><p>Pensamiento crítico, creatividad y producción científica con honestidad intelectual, transparencia, responsabilidad social y cultura de paz.</p></article>
+      </div>
+      <div class="meu-subhead-n">
+        <h3>Fundamentación epistemológica</h3>
+        <p>El aprendizaje se concibe como un proceso situado que articula teoría y práctica, comprensión y acción, conocimiento y contexto. En él confluyen el constructivismo cognitivo, el socioconstructivismo y el constructivismo crítico.</p>
+        <div class="meu-chips-n"><span>Vygotsky</span><span>Bandura</span><span>Freire</span><span>Bruner</span><span>Ausubel</span><span>Biggs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IDENTIDAD Y HORIZONTE (nuevo) -->
+  <section class="meu-section meu-section--light" id="me-identidad">
+    <div class="meu-container">
+      <div class="meu-section-head center">
+        <span class="meu-label">Identidad UNEMI</span>
+        <h2 class="meu-h2">Identidad y <span class="orange">horizonte institucional</span></h2>
+        <p class="meu-lead" style="margin: 20px auto 0">Una institución comprometida con la innovación, la calidad y la transformación social, con un horizonte alineado al Plan Estratégico de Desarrollo Institucional 2025-2029.</p>
+      </div>
+      <div class="meu-grid-n">
+        <article class="meu-card-n"><i class="fas fa-balance-scale"></i><h4>Autonomía responsable</h4><p>Ejerce con libertad y responsabilidad sus funciones sustantivas, con decisiones académicas orientadas al interés público.</p></article>
+        <article class="meu-card-n"><i class="fas fa-award"></i><h4>Calidad de la educación</h4><p>Compromiso permanente con la formación integral, la pertinencia de la oferta y la mejora continua de la gestión.</p></article>
+        <article class="meu-card-n"><i class="fas fa-hands-helping"></i><h4>Responsabilidad social</h4><p>Contribuye al bienestar colectivo con profesionales éticos, conocimiento pertinente y vinculación con la sociedad.</p></article>
+      </div>
+      <div class="meu-subhead-n"><h3>Horizonte institucional</h3></div>
+      <div class="meu-grid-n">
+        <article class="meu-card-n"><i class="fas fa-bullseye"></i><h4>Misión</h4><p>“Formar profesionales competentes con actitud proactiva y valores éticos, desarrollar investigación relevante y ofertar servicios que demanda el sector externo, contribuyendo al desarrollo de la sociedad”.</p></article>
+        <article class="meu-card-n"><i class="fas fa-eye"></i><h4>Visión</h4><p>“Ser una universidad de docencia e investigación”.</p></article>
+        <article class="meu-card-n"><i class="fas fa-gem"></i><h4>Valores</h4><p>Respeto, solidaridad, transparencia, equidad, responsabilidad, sencillez y honestidad, expresados en la convivencia y el quehacer académico.</p></article>
+      </div>
+      <h4 style="margin: 40px 0 0">Principios orientadores del modelo, con enfoque de derechos</h4>
+      <div class="meu-chips-n"><span>Centralidad del estudiante</span><span>Formación integral</span><span>Pertinencia social</span><span>Innovación educativa</span><span>Mejora continua</span></div>
+    </div>
+  </section>
+
+<!-- 8 DIMENSIONES — CAROUSEL 3D CON FLIP CARDS -->
   <section class="meu-section meu-section--navy" id="me-dimensiones" style="border-top: 0">
     <div class="meu-container">
       <div class="meu-section-head center">
@@ -5776,9 +5843,9 @@
                 <div class="dim-card-back">
                   <div class="dim-card-back-label">DIMENSIÓN 01 / 08</div>
                   <h3>Pedagógica</h3>
-                  <p>Consolida metodologías activas, evaluación auténtica y aprendizaje profundo para desarrollar pensamiento crítico, creatividad y compromiso social.</p>
+                  <p>Orienta la enseñanza y el aprendizaje mediante metodologías activas que articulan teoría, práctica, reflexión crítica, colaboración y resolución de problemas.</p>
                   <div class="dim-card-tags">
-                    <span>ABP</span><span>Gamificación</span><span>Aprendizaje-Servicio</span><span>Aula invertida</span><span>Evaluación auténtica</span>
+                    <span>ABP y retos</span><span>Estudio de casos</span><span>Aprendizaje-Servicio</span><span>Aula invertida</span><span>Simulaciones</span>
                   </div>
                 </div>
               </div>
@@ -5816,9 +5883,9 @@
                 <div class="dim-card-back">
                   <div class="dim-card-back-label">DIMENSIÓN 03 / 08</div>
                   <h3>Investigación e innovación con propósito</h3>
-                  <p>Fortalece la investigación formativa y los proyectos aplicados con una orientación clara hacia la solución de problemas reales y el impacto social.</p>
+                  <p>Concibe la investigación como motor intelectual de la universidad y eje de generación, aplicación y transferencia del conocimiento.</p>
                   <div class="dim-card-tags">
-                    <span>Investigación formativa</span><span>Proyectos con propósito</span><span>Innovación</span><span>Impacto social</span>
+                    <span>Investigación formativa</span><span>Semilleros</span><span>Proyectos integradores</span><span>Transferencia</span>
                   </div>
                 </div>
               </div>
@@ -5836,9 +5903,9 @@
                 <div class="dim-card-back">
                   <div class="dim-card-back-label">DIMENSIÓN 04 / 08</div>
                   <h3>Vinculación y Responsabilidad Social</h3>
-                  <p>Vincula el aprendizaje con el contexto local y global para generar impacto social mediante prácticas, proyectos comunitarios y transferencia de conocimiento.</p>
+                  <p>Supera la visión asistencialista y asume el territorio como aula, con prácticas preprofesionales, proyectos comunitarios y transferencia de conocimiento.</p>
                   <div class="dim-card-tags">
-                    <span>Territorio aula</span><span>Proyectos sociales</span><span>Prácticas</span><span>Transferencia</span>
+                    <span>Territorio como aula</span><span>Proyectos comunitarios</span><span>Prácticas</span><span>Transferencia</span>
                   </div>
                 </div>
               </div>
@@ -5856,7 +5923,7 @@
                 <div class="dim-card-back">
                   <div class="dim-card-back-label">DIMENSIÓN 05 / 08</div>
                   <h3>Organizacional y de Gestión</h3>
-                  <p>Fortalece procesos institucionales colaborativos, transparentes y ágiles que sostienen la implementación y la mejora continua del modelo.</p>
+                  <p>Asegura una organización académica eficiente, transparente y orientada a la calidad, con una gobernanza que sostiene la docencia, la investigación y la vinculación.</p>
                   <div class="dim-card-tags">
                     <span>Gobernanza</span><span>Transparencia</span><span>Planificación</span><span>Mejora continua</span>
                   </div>
@@ -5876,9 +5943,9 @@
                 <div class="dim-card-back">
                   <div class="dim-card-back-label">DIMENSIÓN 06 / 08</div>
                   <h3>Internacionalización</h3>
-                  <p>Amplía la formación con movilidad, redes globales y un currículo intercultural que conecta a estudiantes y docentes con experiencias internacionales.</p>
+                  <p>Integra la perspectiva internacional en docencia, investigación, vinculación y gestión, con movilidad de doble vía, redes de cooperación y centros de apoyo.</p>
                   <div class="dim-card-tags">
-                    <span>Movilidad</span><span>Cooperación</span><span>Currículo global</span><span>Intercambio</span>
+                    <span>Movilidad de doble vía</span><span>Redes de cooperación</span><span>Currículo internacional</span><span>Centros de apoyo</span>
                   </div>
                 </div>
               </div>
@@ -5890,15 +5957,15 @@
                 <div class="dim-card-front">
                   <div class="dim-card-num">07</div>
                   <div class="dim-card-icon"><i class="fas fa-robot"></i></div>
-                  <h3>Tecnológica y transformación digital</h3>
+                  <h3>Tecnológica e Innovadora</h3>
                   <p class="dim-card-hint">▾ Clic para ver más</p>
                 </div>
                 <div class="dim-card-back">
                   <div class="dim-card-back-label">DIMENSIÓN 07 / 08</div>
-                  <h3>Tecnológica y transformación digital</h3>
-                  <p>Impulsa el uso estratégico de tecnologías, datos y herramientas digitales para transformar procesos de enseñanza, aprendizaje y gestión.</p>
+                  <h3>Tecnológica e Innovadora</h3>
+                  <p>Reconoce la tecnología como medio para potenciar la enseñanza, el aprendizaje, la investigación y la gestión, con analítica de datos y uso ético de la IA.</p>
                   <div class="dim-card-tags">
-                    <span>Transformación digital</span><span>Competencias digitales</span><span>Datos</span><span>Innovación tecnológica</span>
+                    <span>Competencias digitales</span><span>Analítica de datos</span><span>IA ética</span><span>Tecnologías emergentes</span>
                   </div>
                 </div>
               </div>
@@ -5916,9 +5983,9 @@
                 <div class="dim-card-back">
                   <div class="dim-card-back-label">DIMENSIÓN 08 / 08</div>
                   <h3>Aseguramiento de la Calidad</h3>
-                  <p>Garantiza evaluación constante, evidencia sistemática y procesos de acreditación orientados a la mejora del aprendizaje y la confianza institucional.</p>
+                  <p>Eje transversal de evaluación continua, mejora permanente y rendición de cuentas, con referentes nacionales e internacionales.</p>
                   <div class="dim-card-tags">
-                    <span>Evaluación continua</span><span>Evidencias</span><span>Acreditación</span><span>Mejora</span>
+                    <span>Evaluación continua</span><span>Mejora permanente</span><span>Rendición de cuentas</span><span>Acreditación</span>
                   </div>
                 </div>
               </div>
@@ -6367,14 +6434,13 @@
     </style>
   </section>
 
-  <!-- COMPETENCIAS (Flip cards) -->
+    <!-- COMPETENCIAS (Flip cards) -->
   <section class="meu-section meu-section--light" id="me-competencias">
     <div class="meu-container">
       <div class="meu-section-head center">
         <span class="meu-label">Eje central</span>
         <h2 class="meu-h2">Formación por <span class="orange">competencias</span></h2>
-        <p class="meu-lead" style="margin: 20px auto 0">El modelo reconoce dos tipos de competencias. Pasa el cursor
-          sobre cada tarjeta para conocer su contenido.</p>
+        <p class="meu-lead" style="margin: 20px auto 0">El modelo distingue competencias genéricas institucionales y específicas, que se desarrollan de forma progresiva. Pasa el cursor sobre cada tarjeta para conocer su contenido.</p>
       </div>
 
       <div class="meu-comp-grid">
@@ -6409,16 +6475,22 @@
             <div class="meu-flip-face meu-flip-back">
               <h4>Se vinculan con</h4>
               <ul>
-                <li>Perfil de egreso de la carrera</li>
-                <li>Necesidades del entorno</li>
-                <li>Referentes académicos y laborales</li>
-                <li>Desempeños propios de la disciplina</li>
+                <li>Perfil de egreso de la carrera o programa</li><li>Estudios de pertinencia y necesidades del entorno</li><li>Referentes académicos y profesionales</li><li>Mapa de competencias</li>
               </ul>
             </div>
           </div>
         </div>
       </div>
-    </div>
+          <div class="meu-subhead-n">
+        <h3>Progresión de las competencias en Grado</h3>
+        <p>Desde la comprensión de fundamentos hasta la integración autónoma de saberes en contextos auténticos o simulados.</p>
+      </div>
+      <div class="meu-grid-n">
+        <article class="meu-card-n"><div class="meu-card-n-num">01</div><h4>Unidad básica · Introduce</h4><p>Comprensión y apropiación de los fundamentos.</p></article>
+        <article class="meu-card-n"><div class="meu-card-n-num">02</div><h4>Unidad profesional · Desarrolla</h4><p>Aplica, relaciona y profundiza conocimientos en contextos disciplinares de mayor complejidad.</p></article>
+        <article class="meu-card-n"><div class="meu-card-n-num">03</div><h4>Unidad de titulación · Consolida</h4><p>Integración autónoma de saberes y resolución de problemas complejos en contextos auténticos o simulados.</p></article>
+      </div>
+</div>
   </section>
 
 
@@ -6446,36 +6518,32 @@
         <div class="meu-proceso-visual">
           <div class="meu-proceso-icon"><i class="fas fa-user-graduate"></i></div>
           <h3>El estudiante<br>UNEMI</h3>
-          <p>Protagonista activo, reflexivo y altamente responsable de su propio aprendizaje.</p>
+          <p>Protagonista de su proceso formativo, con una participación activa, ética y autorregulada en su aprendizaje.</p>
         </div>
         <div class="meu-proceso-list">
           <h4>Capacidades que desarrolla</h4>
           <div class="meu-proceso-item">
             <div class="meu-proceso-item-icon"><i class="fas fa-brain"></i></div>
             <div>
-              <strong>Autonomía progresiva</strong>
-              <span>Toma decisiones sobre su propio proceso de aprendizaje con creciente independencia.</span>
+              <strong>Autorregulación académica</strong><span>Planifica, ejecuta y evalúa su propio aprendizaje.</span>
             </div>
           </div>
           <div class="meu-proceso-item">
             <div class="meu-proceso-item-icon"><i class="fas fa-lightbulb"></i></div>
             <div>
-              <strong>Pensamiento crítico</strong>
-              <span>Analiza, cuestiona y propone soluciones a problemas reales de su entorno.</span>
+              <strong>Toma de decisiones</strong><span>Asume decisiones sobre su trayectoria formativa con autonomía y responsabilidad.</span>
             </div>
           </div>
           <div class="meu-proceso-item">
             <div class="meu-proceso-item-icon"><i class="fas fa-users"></i></div>
             <div>
-              <strong>Colaboración</strong>
-              <span>Trabaja en equipo, comunica ideas y construye conocimiento colectivo.</span>
+              <strong>Trabajo colaborativo</strong><span>Construye conocimiento en interacción con otros, en contextos diversos.</span>
             </div>
           </div>
           <div class="meu-proceso-item">
             <div class="meu-proceso-item-icon"><i class="fas fa-laptop-code"></i></div>
             <div>
-              <strong>Ciudadanía digital</strong>
-              <span>Usa tecnologías e inteligencia artificial de manera ética y responsable.</span>
+              <strong>Uso ético y crítico</strong><span>Utiliza tecnologías e inteligencia artificial con criterio ético y crítico.</span>
             </div>
           </div>
         </div>
@@ -6485,36 +6553,28 @@
         <div class="meu-proceso-visual">
           <div class="meu-proceso-icon"><i class="fas fa-chalkboard-teacher"></i></div>
           <h3>El docente<br>UNEMI</h3>
-          <p>Mediador, diseñador de experiencias formativas e impulsor constante de la mejora educativa.</p>
+          <p>Mediador del aprendizaje, diseñador de experiencias formativas y referente ético y profesional.</p>
         </div>
         <div class="meu-proceso-list">
-          <h4>Funciones clave del docente</h4>
+          <h4>Perfil del docente</h4>
           <div class="meu-proceso-item">
             <div class="meu-proceso-item-icon"><i class="fas fa-hands-helping"></i></div>
             <div>
-              <strong>Mediador del aprendizaje</strong>
-              <span>Facilita la construcción de conocimiento significativo y altamente contextualizado.</span>
+              <strong>Mediador del aprendizaje y mentor</strong><span>Crea condiciones para el descubrimiento, conecta al estudiante con su entorno y orienta su proyecto de vida.</span>
             </div>
           </div>
           <div class="meu-proceso-item">
-            <div class="meu-proceso-item-icon"><i class="fas fa-project-diagram"></i></div>
-            <div>
-              <strong>Diseñador de experiencias</strong>
-              <span>Planifica actividades estratégicas que movilizan competencias en situaciones reales.</span>
+            <div class="meu-proceso-item-icon"><i class="fas fa-project-diagram"></i></div><div><strong>Pensamiento integrador e interdisciplinario</strong><span>Promueve el diálogo entre disciplinas y saberes.</span>
             </div>
           </div>
           <div class="meu-proceso-item">
-            <div class="meu-proceso-item-icon"><i class="fas fa-chart-line"></i></div>
-            <div>
-              <strong>Evaluación formativa</strong>
-              <span>Retroalimenta de forma continua y constructiva para mejorar el proceso formativo.</span>
+            <div class="meu-proceso-item-icon"><i class="fas fa-flask"></i></div><div><strong>Investigador y generador de conocimiento</strong><span>Guía a los estudiantes para descubrir, cuestionar, indagar y crear nuevo conocimiento.</span></div></div><div class="meu-proceso-item"><div class="meu-proceso-item-icon"><i class="fas fa-hand-holding-heart"></i></div><div><strong>Compromiso ético, inclusivo y social</strong><span>Atiende la diversidad con equidad, justicia e inclusión en su práctica diaria.</span>
             </div>
           </div>
           <div class="meu-proceso-item">
             <div class="meu-proceso-item-icon"><i class="fas fa-robot"></i></div>
             <div>
-              <strong>Uso responsable de la IA</strong>
-              <span>Integra tecnologías emergentes con sólido criterio pedagógico y ético.</span>
+              <strong>Innovador tecnológico y aprendizaje continuo</strong><span>Integra tecnologías e IA con uso ético y se actualiza de forma permanente.</span>
             </div>
           </div>
         </div>
@@ -6527,7 +6587,7 @@
     <div class="meu-container">
       <div class="meu-section-head center">
         <h2 class="meu-h2">Modalidades y <span class="orange">perfil de egreso</span></h2>
-        <p class="meu-lead" style="margin: 20px auto 0">La UNEMI flexibiliza su ecosistema educativo garantizando equivalencia de calidad en todas sus modalidades oficiales, mientras el perfil de egreso guía el diseño curricular, la progresión formativa y la evaluación del aprendizaje.</p>
+        <p class="meu-lead" style="margin: 20px auto 0">La UNEMI flexibiliza su ecosistema educativo garantizando rigurosidad y equivalencia de calidad en todas sus modalidades oficiales, mientras el perfil de egreso guía el diseño curricular, la progresión formativa y la evaluación del aprendizaje.</p>
       </div>
 
       <div class="meu-modalidad-tiles">
@@ -6571,13 +6631,35 @@
         <article class="meu-perfil-card3">
           <div class="meu-perfil-card3-num">03</div>
           <h4>Evaluación del aprendizaje</h4>
-          <p>Permite evidenciar la capacidad del estudiante para integrar teoría, práctica y valores en situaciones profesionales y sociales.</p>
+          <p>Permite evidenciar la capacidad del estudiante o participante para integrar teoría, práctica y valores en situaciones profesionales y sociales.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- POSGRADO + INTERNACIONALIZACIÓN -->
+  <!-- AMBIENTES DE APRENDIZAJE (nuevo) -->
+  <section class="meu-section meu-section--dark" id="me-ambientes">
+    <div class="meu-container">
+      <div class="meu-section-head center">
+        <span class="meu-label">Experiencia formativa</span>
+        <h2 class="meu-h2">Ambientes y <span class="orange">experiencias de aprendizaje</span></h2>
+        <p class="meu-lead" style="margin: 20px auto 0">Escenarios físicos, virtuales, comunitarios, profesionales y culturales, diseñados con inclusión, accesibilidad y acompañamiento oportuno.</p>
+      </div>
+      <div class="meu-grid-n" style="--cols:4">
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-chalkboard"></i><h4>Aulas presenciales renovadas</h4></div>
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-laptop"></i><h4>Entornos virtuales y plataformas digitales</h4></div>
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-flask"></i><h4>Laboratorios y talleres experimentales</h4></div>
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-users"></i><h4>Comunidades de aprendizaje</h4></div>
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-map-marked-alt"></i><h4>El territorio como aula</h4></div>
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-palette"></i><h4>Espacios culturales y artísticos</h4></div>
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-briefcase"></i><h4>Entornos laborales reales</h4></div>
+        <div class="meu-card-n meu-tile-n"><i class="fas fa-universal-access"></i><h4>Ambientes inclusivos y de bienestar</h4></div>
+      </div>
+      <p class="meu-lead" style="margin: 36px auto 0; text-align: center">Según cada carrera, incluyen experiencias de formación dual entre la universidad y entornos laborales reales.</p>
+    </div>
+  </section>
+
+<!-- POSGRADO + INTERNACIONALIZACIÓN -->
   <section class="meu-section meu-section--light" id="me-posgrado">
     <div class="meu-container">
       <div class="meu-section-head">
@@ -6586,8 +6668,7 @@
             <span class="meu-label">Formación para toda la vida</span>
             <h2 class="meu-h2">Posgrado y <span class="orange">proyección global</span></h2>
           </div>
-          <p class="meu-lead">El modelo consolida una visión de educación sin fronteras, certificable, flexible y con un
-            profundo impacto científico global.</p>
+          <p class="meu-lead">El modelo articula Grado, Posgrado y Educación Continua en un ecosistema formativo flexible, modular y certificable, con proyección nacional e internacional.</p>
         </div>
       </div>
 
@@ -6604,8 +6685,7 @@
               aplicada, la innovación y la generación de respuestas pertinentes a problemas complejos del entorno.</li>
             <li><strong>Propuestas flexibles.</strong> Programas de actualización, perfeccionamiento y reconversión
               profesional articulados con demandas productivas y científicas.</li>
-            <li><strong>Rutas modulares.</strong> Microcredenciales, minors, certificaciones progresivas y diplomados
-              acumulables para maximizar empleabilidad y agilidad.</li>
+            <li><strong>Rutas modulares.</strong> Microcredenciales, minors, certificaciones progresivas, diplomados y cursos extracurriculares que fortalecen la empleabilidad y el aprendizaje a lo largo de la vida.</li>
           </ul>
         </article>
 
@@ -6614,13 +6694,10 @@
             <div class="meu-posgrado-icon"><i class="fas fa-globe-americas"></i></div>
             <h3>Internacionalización sin fronteras</h3>
           </div>
-          <p>La UNEMI se proyecta con alcance nacional e internacional, concibiendo la internacionalización como una
-            estrategia transversal que robustece la docencia y la vinculación.</p>
+          <p>La UNEMI se proyecta con alcance nacional e internacional, concibiendo la internacionalización como una estrategia transversal de fortalecimiento académico, intercultural y organizacional.</p>
           <ul>
-            <li><strong>Estrategia transversal.</strong> Movilidad académica, redes internacionales de cooperación,
-              internacionalización curricular e intercambio mediante centros de apoyo globales.</li>
-            <li><strong>Perspectiva global docente.</strong> Diseñar experiencias en el aula con visión global,
-              potenciar competencias interculturales e incorporar referentes internacionales de vanguardia.</li>
+            <li><strong>Estrategia transversal.</strong> Movilidad académica de doble vía, redes de cooperación e internacionalización del currículo, la investigación y la vinculación.</li>
+            <li><strong>Presencia ampliada.</strong> Extensiones y centros de apoyo en el exterior que acompañan a estudiantes, graduados y docentes dentro y fuera del país.</li>
           </ul>
         </article>
       </div>
@@ -6649,14 +6726,10 @@
           </div>
           <div class="meu-step-body">
             <div class="meu-step-level">MACROCURRÍCULO</div>
-            <h3>Lineamientos institucionales</h3>
-            <p>Define los lineamientos institucionales, las modalidades de estudio, la flexibilidad curricular, el
-              sistema de créditos y la organización general del aprendizaje.</p>
+            <h3>Marco institucional</h3>
+            <p>Define los lineamientos, las modalidades de estudio, la flexibilidad curricular, el sistema de créditos y la organización del aprendizaje: en contacto con el docente, práctico-experimental y autónomo.</p>
             <div class="meu-step-tags">
-              <span class="meu-step-tag">Política curricular</span>
-              <span class="meu-step-tag">Modalidades</span>
-              <span class="meu-step-tag">Sistema de créditos</span>
-              <span class="meu-step-tag">Flexibilidad</span>
+              <span class="meu-step-tag">Modalidades</span><span class="meu-step-tag">Sistema de créditos</span><span class="meu-step-tag">Flexibilidad</span><span class="meu-step-tag">Organización del aprendizaje</span>
             </div>
           </div>
         </div>
@@ -6668,13 +6741,10 @@
           </div>
           <div class="meu-step-body">
             <div class="meu-step-level">MESOCURRÍCULO</div>
-            <h3>Propuesta de carrera o programa</h3>
-            <p>Concreta la propuesta de cada carrera o programa, incluyendo perfiles, competencias, resultados de
-              aprendizaje, malla curricular, prácticas, metodologías y evaluación.</p>
+            <h3>Proyecto de carrera o programa</h3>
+            <p>Concreta cada carrera o programa: perfiles de ingreso y egreso, competencias, resultados de aprendizaje, estructura y mapa curricular, y estrategias de evaluación.</p>
             <div class="meu-step-tags">
-              <span class="meu-step-tag">Perfil de egreso</span>
-              <span class="meu-step-tag">Malla curricular</span>
-              <span class="meu-step-tag">Resultados de aprendizaje</span>
+              <span class="meu-step-tag">Perfil de ingreso</span><span class="meu-step-tag">Perfil de egreso</span><span class="meu-step-tag">Mapa curricular</span><span class="meu-step-tag">Resultados de aprendizaje</span>
             </div>
           </div>
         </div>
@@ -6686,14 +6756,10 @@
           </div>
           <div class="meu-step-body">
             <div class="meu-step-level">MICROCURRÍCULO</div>
-            <h3>Experiencias concretas del aula</h3>
-            <p>Se expresa en el sílabo, el plan analítico, las guías didácticas y las experiencias concretas que el
-              docente implementa en el aula o entorno formativo.</p>
+            <h3>Transferencia al aula</h3>
+            <p>Se expresa en el programa analítico, el sílabo y las tutorías académicas, que traducen el currículo en experiencias, evidencias y retroalimentación en el aula o entorno formativo.</p>
             <div class="meu-step-tags">
-              <span class="meu-step-tag">Sílabo</span>
-              <span class="meu-step-tag">Plan analítico</span>
-              <span class="meu-step-tag">Guías didácticas</span>
-              <span class="meu-step-tag">Evaluación</span>
+              <span class="meu-step-tag">Programa analítico</span><span class="meu-step-tag">Sílabo</span><span class="meu-step-tag">Tutorías académicas</span><span class="meu-step-tag">Evaluación</span>
             </div>
           </div>
         </div>
@@ -6718,10 +6784,7 @@
           <p>La evaluación es un proceso sistémico, formativo, auténtico e integral. Su propósito no es únicamente
             calificar, sino comprobar que el estudiante integra conocimientos, habilidades y valores.</p>
           <ul>
-            <li>Rúbricas y evidencias de aprendizaje</li>
-            <li>Portafolios y proyectos</li>
-            <li>Evaluación continua y retroalimentación</li>
-            <li>Orientada al desarrollo progresivo</li>
+            <li>Modelo de doble eje</li><li>Rúbricas y evidencias de aprendizaje</li><li>Heteroevaluación, coevaluación y autoevaluación</li><li>Evaluación formativa y sumativa</li>
           </ul>
         </article>
 
@@ -6734,7 +6797,7 @@
             <li>Integración ética y formativa</li>
             <li>Pertinencia pedagógica</li>
             <li>Protección de datos</li>
-            <li>Preparación tecnológica</li>
+            <li>Alfabetización en IA</li>
           </ul>
         </article>
 
@@ -6744,27 +6807,32 @@
           <p>La calidad es un proceso permanente de reflexión, evaluación y mejora basado en evidencias y analítica de
             datos para fortalecer la docencia y el currículo.</p>
           <ul>
-            <li>Analítica de datos educativos</li>
-            <li>Evaluación no punitiva</li>
-            <li>Identificación de brechas</li>
-            <li>Estándares de calidad</li>
+            <li>Analítica de datos educativos</li><li>Alertas tempranas</li><li>Uso no punitivo de los datos</li><li>Ciclo PHVA de mejora</li>
           </ul>
         </article>
       </div>
-    </div>
+          <div class="meu-subhead-n" id="me-doble-eje">
+        <h3>Sistema integral de evaluación: modelo de doble eje</h3>
+        <p>Dos ejes complementarios que aseguran la coherencia entre el aprendizaje en cada asignatura y el cumplimiento del perfil de egreso.</p>
+      </div>
+      <div class="meu-grid-n" style="--cols:2">
+        <article class="meu-card-n"><div class="meu-card-n-num">EJE 1</div><h4>Rendimiento académico</h4><p>Valora y certifica el logro progresivo de los resultados de aprendizaje en asignaturas, módulos y otros espacios formativos.</p><ul><li>Gestión formativa y práctica</li><li>Examen o acreditación final</li><li>Retroalimentación continua</li><li>Calificación académica</li></ul></article>
+        <article class="meu-card-n"><div class="meu-card-n-num">EJE 2</div><h4>Logro del perfil de egreso</h4><p>Verifica, con evidencias integradoras e hitos estratégicos, el desarrollo de las competencias del perfil de egreso.</p><ul><li>Evaluaciones integradoras</li><li>Prácticas preprofesionales</li><li>Proyectos integradores, titulación y vinculación</li><li>Seguimiento a graduados y empleadores</li></ul></article>
+      </div>
+      <p style="margin: 28px 0 0; font-size: 15px">Los resultados del Eje 2 tienen una finalidad formativa y estratégica: no constituyen una segunda calificación ni modifican el récord académico.</p>
+</div>
   </section>
 
 
 
-  <!-- CTA DESCARGA -->
+    <!-- CTA DESCARGA -->
   <section class="meu-cta-section" id="me-descarga">
     <div class="meu-cta-inner">
       <div class="meu-cta-meu">MEU</div>
       <div class="meu-cta-body">
         <p>DOCUMENTO MAESTRO · 2026</p>
         <h2>Modelo Educativo UNEMI 2026</h2>
-        <p>Descargue la propuesta completa que norma el marco conceptual institucional, el diseño curricular, la
-          evaluación auténtica y la mejora continua basada en analítica de datos.</p>
+        <p>Descargue el documento completo del modelo socioconstructivista basado en competencias: fundamentos, formación por competencias, arquitectura curricular, sistema integral de evaluación y mejora continua.</p>
       </div>
       <div class="meu-cta-actions">
         <button id="meuDescargaPDF">
@@ -6863,7 +6931,7 @@
       </div>
       <div class="meu-footer-col">
         <h5>MODELO 2026</h5>
-        <a href="#me-intro">Visión</a>
+        <a href="#me-intro">Fundamentos</a><a href="#me-identidad">Identidad</a><a href="#me-ambientes">Ambientes</a><a href="#me-doble-eje">Doble eje</a>
         <a href="#me-competencias">Competencias</a>
         <a href="#me-dimensiones">Dimensiones</a>
         <a href="#me-arquitectura">Currículo</a>

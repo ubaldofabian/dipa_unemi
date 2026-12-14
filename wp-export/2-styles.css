@@ -3717,3 +3717,145 @@ section {
           font-size: 12px !important;
         }
       }
+
+
+    /* Estilo para Modalidades y Perfil de egreso (alineado a la estética del sitio) */
+    #me-modalidad .meu-modalidad-tiles {
+      display: grid !important;
+      grid-template-columns: repeat(5, 1fr) !important;
+      gap: 16px !important;
+      margin-top: 48px !important;
+    }
+
+    #me-modalidad .meu-modalidad-tile {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 14px !important;
+      text-align: center !important;
+      padding: 30px 16px !important;
+      background: #ffffff !important;
+      border: 1px solid var(--line-light) !important;
+      transition: all .3s !important;
+    }
+
+    #me-modalidad .meu-modalidad-tile:hover {
+      transform: translateY(-6px) !important;
+      border-color: var(--orange) !important;
+      box-shadow: 0 20px 40px rgba(0, 35, 52, 0.1) !important;
+    }
+
+    #me-modalidad .meu-modalidad-tile i {
+      width: 52px !important;
+      height: 52px !important;
+      display: grid !important;
+      place-items: center !important;
+      background: var(--navy) !important;
+      color: var(--gold) !important;
+      font-size: 20px !important;
+    }
+
+    #me-modalidad .meu-modalidad-tile span {
+      font-size: 14px !important;
+      font-weight: 700 !important;
+      letter-spacing: -0.01em !important;
+      color: var(--text-on-light) !important;
+    }
+
+    #me-modalidad .meu-perfil-subhead {
+      margin-top: 72px !important;
+      padding-top: 40px !important;
+      border-top: 1px solid var(--line-light) !important;
+    }
+
+    #me-modalidad .meu-perfil-subhead h3 {
+      font-size: 24px !important;
+      font-weight: 800 !important;
+      letter-spacing: -0.015em !important;
+      color: var(--text-on-light) !important;
+    }
+
+    #me-modalidad .meu-perfil-grid-3 {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 24px !important;
+      margin-top: 32px !important;
+    }
+
+    #me-modalidad .meu-perfil-card3 {
+      background: #ffffff !important;
+      border: 1px solid var(--line-light) !important;
+      padding: 36px 32px !important;
+      transition: all .3s !important;
+    }
+
+    #me-modalidad .meu-perfil-card3:hover {
+      transform: translateY(-6px) !important;
+      border-color: var(--orange) !important;
+      box-shadow: 0 20px 40px rgba(0, 35, 52, 0.1) !important;
+    }
+
+    #me-modalidad .meu-perfil-card3-num {
+      font-size: 40px !important;
+      font-weight: 800 !important;
+      letter-spacing: -0.03em !important;
+      color: var(--orange) !important;
+      line-height: 1 !important;
+      margin-bottom: 18px !important;
+    }
+
+    #me-modalidad .meu-perfil-card3 h4 {
+      font-size: 17px !important;
+      font-weight: 800 !important;
+      line-height: 1.3 !important;
+      color: var(--text-on-light) !important;
+      margin-bottom: 12px !important;
+    }
+
+    #me-modalidad .meu-perfil-card3 p {
+      font-size: 14px !important;
+      color: var(--text-light-dim) !important;
+      line-height: 1.7 !important;
+    }
+
+    @media (max-width: 980px) {
+      #me-modalidad .meu-modalidad-tiles {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+
+      #me-modalidad .meu-perfil-grid-3 {
+        grid-template-columns: 1fr !important;
+      }
+    }
+
+    @media (max-width: 560px) {
+      #me-modalidad .meu-modalidad-tiles {
+        grid-template-columns: 1fr !important;
+      }
+    }
+
+/* ===== SECCIONES NUEVAS (modelo socioconstructivista, 14/12/2026) ===== */
+.meu-grid-n { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 24px; margin-top: 40px; }
+.meu-card-n { background: #fff; border: 1px solid var(--line-light); padding: 32px 28px; transition: all .3s; }
+.meu-card-n:hover { transform: translateY(-6px); border-color: var(--orange); box-shadow: 0 20px 40px rgba(0, 35, 52, .1); }
+.meu-section--dark .meu-card-n { background: rgba(255, 255, 255, .04); border-color: rgba(255, 255, 255, .14); }
+.meu-card-n-num { font-size: 34px; font-weight: 800; color: var(--orange); line-height: 1; margin-bottom: 16px; }
+.meu-card-n > i { width: 48px; height: 48px; display: grid; place-items: center; background: var(--navy); color: var(--gold); font-size: 19px; margin-bottom: 18px; }
+.meu-section--dark .meu-card-n > i { background: var(--orange); color: #fff; }
+.meu-card-n h4 { font-size: 17px; font-weight: 800; line-height: 1.3; margin: 0 0 10px; }
+.meu-card-n p { font-size: 14px; line-height: 1.7; margin: 0; }
+.meu-section--light .meu-card-n p { color: #444 !important; }
+.meu-card-n ul { list-style: none; margin: 18px 0 0; padding: 0; }
+.meu-card-n li { list-style: none; padding: 8px 0 8px 14px; border-left: 3px solid var(--orange); margin: 0 0 8px; font-size: 14px; }
+.meu-tile-n { text-align: center; padding: 28px 16px; }
+.meu-tile-n > i { margin: 0 auto 14px; }
+.meu-tile-n h4 { font-size: 15px; margin: 0; }
+.meu-subhead-n { margin-top: 64px; padding-top: 36px; border-top: 1px solid var(--line-light); }
+.meu-section--dark .meu-subhead-n { border-top-color: rgba(255, 255, 255, .14); }
+.meu-subhead-n h3 { font-size: 24px; font-weight: 800; margin: 0; }
+.meu-subhead-n p { max-width: 780px; margin: 12px 0 0; font-size: 15px; line-height: 1.7; }
+.meu-chips-n { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.meu-chips-n span { padding: 8px 16px; border: 1px solid var(--orange); color: var(--orange); font-size: 13px; font-weight: 700; }
+@media (max-width: 980px) { .meu-grid-n { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .meu-grid-n { grid-template-columns: 1fr; } }
