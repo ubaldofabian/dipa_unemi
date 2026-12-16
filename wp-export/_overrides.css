@@ -2187,6 +2187,6 @@
 .meu-amb-tile i { flex: 0 0 24px; font-size: 20px; text-align: center; color: var(--orange); }
 .meu-amb-tile span { color: #fff; font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.3; }
 .meu-amb-nota { margin: 28px auto 0; font-size: 14px; color: rgba(255, 255, 255, .75); text-align: center }
-.meu-galeria-grid .meu-galeria-item--alta { grid-row: span 2; }
+.meu-galeria-grid .meu-galeria-item--ancha { grid-column: span 2; }
 @media (max-width: 1024px) { .meu-amb-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .meu-amb-grid { grid-template-columns: 1fr; } }
